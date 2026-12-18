@@ -27,7 +27,7 @@
 | <a href="https://github.com/IBM2026-Team6">IBM 해커톤</a> | Domain Expert |
 
 
-<a href="">vlog📕</a>
+<a href="">blog📕 (생성중)</a>
 
 
 
