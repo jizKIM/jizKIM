@@ -1,6 +1,20 @@
-## Hi there 👋
+## 김지성의 공간 
 
-name is jisung kim
+
+<details>
+<summary><b>프로젝트 경험 </b></summary>
+
+- [대학 팀프로젝트](https://github.com/HarryKito/ky-algorithm-class-b)
+- [IBM 해커톤](https://github.com/IBM2026-Team6)
+
+</details>
+
+
+
+
+
+
+
 
 
 <!--
