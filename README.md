@@ -8,12 +8,12 @@
 <table width="100%">
   <tr>
     <td width="50%">
-      <b>첫 번째 칸</b><br>
-       <a href="https://github.com/HarryKito/ky-algorithm-class-b">A</a>
+      <b></b><br>
+       <a href="https://github.com/HarryKito/ky-algorithm-class-b">대학 프로젝트</a>
     </td>
     <td width="50%">
-      <b>두 번째 칸</b><br>
-      설명 내용입니다. <a href="https://github.com/IBM2026-Team6">B</a>
+      <b></b><br>
+      <a href="https://github.com/IBM2026-Team6">IBM 해커톤</a>
     </td>
   </tr>
 </table>
