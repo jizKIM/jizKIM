@@ -1,23 +1,25 @@
 ## 김지성의 공간 
 
 
-<table>
-  <tr>
-    <td>
-      여기에 원하는 내용을 적습니다.<br>
-      링크는 <a href="https://example.com">A</a>처럼 넣으면 됩니다.
-    </td>
-  </tr>
-</table>
+
 <details>
 <summary><b>프로젝트 경험 </b></summary>
 
-- [대학 팀프로젝트](https://github.com/HarryKito/ky-algorithm-class-b)
-- [IBM 해커톤](https://github.com/IBM2026-Team6)
+<table width="100%">
+  <tr>
+    <td width="50%">
+      <b>첫 번째 칸</b><br>
+       <a href="https://github.com/HarryKito/ky-algorithm-class-b">A</a>
+    </td>
+    <td width="50%">
+      <b>두 번째 칸</b><br>
+      설명 내용입니다. <a href="https://github.com/IBM2026-Team6">B</a>
+    </td>
+  </tr>
+</table>
+
 
 </details>
-
-
 
 
 
